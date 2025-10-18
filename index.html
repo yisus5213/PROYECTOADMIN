@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digi-Talent - Instituto de Educación Tecnológica</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Animaciones AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: "#1e3a8a",
+            "dark-red": "#991b1b",
+            gold: "#facc15",
+          },
+          fontFamily: {
+            poppins: ["Poppins", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-white font-poppins">
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md shadow-md transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+      <div class="flex items-center">
+        <img src="img/logo.png" alt="logo" width="140" height="140" class="transition-transform duration-500 hover:scale-105" />
+      </div>
+      <div class="hidden md:flex space-x-6 font-medium">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#carreras" class="nav-link">Carreras</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-navy focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden bg-white border-t shadow-lg md:hidden text-center">
+      <a href="#inicio" class="mobile-link">Inicio</a>
+      <a href="#carreras" class="mobile-link">Carreras</a>
+      <a href="#nosotros" class="mobile-link">Nosotros</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero-gradient text-white h-screen flex flex-col justify-center items-center text-center px-6">
+    <div data-aos="zoom-in" data-aos-duration="1000">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">Bienvenido a <span class="text-gold">Digi-Talent</span></h1>
+      <p class="text-lg md:text-2xl mb-10 max-w-2xl mx-auto text-gray-100">
+        Instituto líder en educación tecnológica para jóvenes. Formamos los talentos digitales del futuro.
+      </p>
+      <div class="space-x-4">
+        <a href="#carreras" class="btn-glow">Ver Carreras</a>
+        <a href="#contacto" class="btn-outline">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carreras -->
+  <section id="carreras" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="section-title" data-aos="fade-up">Nuestras Carreras</h2>
+      <p class="section-subtitle mb-12" data-aos="fade-up" data-aos-delay="100">
+        Programas diseñados para las demandas del mercado tecnológico actual.
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div class="career-card" data-aos="fade-up"><span>💻</span><h4>Ingeniería en Software</h4><p>Desarrollo de aplicaciones y sistemas modernos.</p></div>
+        <div class="career-card" data-aos="fade-up" data-aos-delay="100"><span>🤖</span><h4>Inteligencia Artificial</h4><p>Machine Learning y sistemas inteligentes.</p></div>
+        <div class="career-card" data-aos="fade-up" data-aos-delay="200"><span>🔒</span><h4>Ciberseguridad</h4><p>Protección de redes y datos digitales.</p></div>
+        <div class="career-card" data-aos="fade-up" data-aos-delay="300"><span>📊</span><h4>Ciencia de Datos</h4><p>Analiza e interpreta información valiosa.</p></div>
+        <div class="career-card" data-aos="fade-up" data-aos-delay="400"><span>🎮</span><h4>Desarrollo de Videojuegos</h4><p>Diseña experiencias interactivas únicas.</p></div>
+        <div class="career-card" data-aos="fade-up" data-aos-delay="500"><span>☁️</span><h4>Computación en la Nube</h4><p>Implementa infraestructuras digitales seguras.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto text-center px-6">
+      <h2 class="section-title" data-aos="fade-up">Sobre Digi-Talent</h2>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        Formamos a jóvenes apasionados por la tecnología, brindándoles herramientas prácticas para destacar en el futuro digital.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-24 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h2 class="section-title" data-aos="fade-up">Contáctanos</h2>
+      <p class="section-subtitle mb-10" data-aos="fade-up" data-aos-delay="100">
+        ¿Listo para comenzar tu futuro en tecnología? Escríbenos:
+      </p>
+      <form id="contact-form" class="bg-white p-8 rounded-xl shadow-xl space-y-4" data-aos="zoom-in">
+        <input type="text" placeholder="Nombre Completo" required class="form-input" />
+        <input type="email" placeholder="Correo Electrónico" required class="form-input" />
+        <textarea placeholder="Mensaje" rows="4" required class="form-input"></textarea>
+        <button type="submit" class="btn-glow w-full">Enviar</button>
+        <div id="form-message" class="hidden mt-4"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy text-white py-10 text-center">
+    <p>&copy; 2025 Digi-Talent — Instituto de Educación Tecnológica</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
